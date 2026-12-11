@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artigos Militares 🔰</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header class="topo">
+        <a class="marca" href="dashboard.html">
+            <img src="../assets/logoimages.png" alt="Logo do ERP">
+            <span>Artigos Militares 🔰</span>
+        </a>
+
+        <div class="usuario">
+            <a href="#carrinho">Carrinho</a>
+            <a href="../index.html">Sair</a>
+        </div>
+    </header>
+
+    <div class="layout">
+        <aside class="menu-lateral">
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="clientes.html">Clientes</a>
+                <a class="ativo" href="produtos.html">Produtos</a>
+                <a href="estoque.html">Estoque</a>
+                <a href="financeiro.html">Financeiro</a>
+                <a href="sobre.html">sobre</a>
+            </nav>
+        </aside>
+
+        <main class="conteudo">
+            <div class="titulo-pagina">
+                <div>
+                    <h1>Produtos</h1>
+                    <p>Escolha os produtos, informe a quantidade e adicione ao carrinho.</p>
+                </div>
+                <a class="botao botao-principal link-botao" href="#carrinho">Ver carrinho</a>
+            </div>
+
+            <section class="grade-produtos" aria-label="Lista de produtos">
+                <!-- CARD 1: troque a imagem, o nome, a descrição e o preço. -->
+                <article class="card produto-card">
+                    <img src="../assets/blaclava.jpg" alt="Imagem do Produto 1">
+                    <div class="produto-conteudo">
+                        <span class="produto-categoria">Categoria - balaclava</span>
+                        <h2>Balaclava Preta</h2>
+                        <p>Balaclava preta tática, leve e confortável, ideal para proteção do rosto e pescoço.</p>
+                        <strong class="produto-preco">R$ 49,90</strong>
+                        <form class="produto-acoes" action="#carrinho">
+                            <label for="quantidade-1">Quantidade</label>
+                            <input id="quantidade-1" name="quantidade" type="number" min="1" value="1">
+                            <button class="botao botao-principal" type="submit">Adicionar ao carrinho</button>
+                        </form>
+                    </div>
+                </article>
+
+                <article class="card produto-card">
+                    <img src="../assets/blusa.jpg" alt="Imagem do Produto 2">
+                    <div class="produto-conteudo">
+                        <span class="produto-categoria">Categoria - blusa</span>
+                        <h2>Combat Shirt Safo Militar Multicam</h2>
+                        <p>A Combat Shirt oferece conforto, resistência e proteção para praticantes de Airsoft, combinando tecido Ripstop e Dryfit para melhor ventilação, mobilidade e desempenho durante as partidas.</p>
+                        <strong class="produto-preco">R$ 299,90</strong>
+                        <form class="produto-acoes" action="#carrinho">
+                            <label for="quantidade-2">Quantidade</label>
+                            <input id="quantidade-2" name="quantidade" type="number" min="1" value="1">
+                            <button class="botao botao-principal" type="submit">Adicionar ao carrinho</button>
+                        </form>
+                    </div>
+                </article>
+
+                <article class="card produto-card">
+                    <img src="../assets/Calça.jpg" alt="Imagem do Produto 3">
+                    <div class="produto-conteudo">
+                        <span class="produto-categoria">Categoria - calça</span>
+                        <h2>Calça Tática Resgate Poly Rip Stop Coyote</h2>
+                        <p>Calça tática resistente e confortável, ideal para Airsoft, Paintball e atividades ao ar livre. Possui costuras reforçadas, joelheiras duplas e seis bolsos funcionais para maior praticidade.</p>
+                        <strong class="produto-preco">R$ 199,90</strong>
+                        <form class="produto-acoes" action="#carrinho">
+                            <label for="quantidade-3">Quantidade</label>
+                            <input id="quantidade-3" name="quantidade" type="number" min="1" value="1">
+                            <button class="botao botao-principal" type="submit">Adicionar ao carrinho</button>
+                        </form>
+                    </div>
+                </article>
+
+                <article class="card produto-card">
+                    <img src="../assets/camiseta.jpg" alt="Imagem do Produto 4">
+                    <div class="produto-conteudo">
+                        <span class="produto-categoria">Categoria - camisa</span>
+                        <h2>Camiseta Dry Fit Exército Brasileiro</h2>
+                        <p>As camisetas camufladas são peças indispensável para uso em jogos de Airsoft ou casualmente, por conta de seu design moderno, tornando-se ideal para todas ocasiões, Mantém o conforto e durabilidade, as peças se camuflam facilmente em diversos ambientes.</p>
+                        <strong class="produto-preco">R$ 99,90</strong>
+                        <form class="produto-acoes" action="#carrinho">
+                            <label for="quantidade-4">Quantidade</label>
+                            <input id="quantidade-4" name="quantidade" type="number" min="1" value="1">
+                            <button class="botao botao-principal" type="submit">Adicionar ao carrinho</button>
+                        </form>
+                    </div>
+                </article>
+
+                <article class="card produto-card">
+                    <img src="../assets/luva.jpg" alt="Imagem do Produto 5">
+                    <div class="produto-conteudo">
+                        <span class="produto-categoria">Categoria - LUVA</span>
+                        <h2>Luva Tática Invictus Crasher Police Kevlar</h2>
+                        <p>Luva tática resistente a cortes, com palma reforçada em Kevlar® e proteção em TPR no dorso e nas falanges, oferecendo maior segurança e resistência.</p>
+                        <strong class="produto-preco">R$ 389,90</strong>
+                        <form class="produto-acoes" action="#carrinho">
+                            <label for="quantidade-5">Quantidade</label>
+                            <input id="quantidade-5" name="quantidade" type="number" min="1" value="1">
+                            <button class="botao botao-principal" type="submit">Adicionar ao carrinho</button>
+                        </form>
+                    </div>
+                </article>
+
+                <article class="card produto-card">
+                    <img src="../assets/oculos.jpg" alt="Imagem do Produto 6">
+                    <div class="produto-conteudo">
+                        <span class="produto-categoria">Categoria - oculos</span>
+                        <h2>Óculos Tático Invictus Focus Preto Solar</h2>
+                        <p>Óculos táticos Focus com lentes de policarbonato, proteção UV 400 e tecnologia antiembaçante. Resistentes, confortáveis e ideais para atividades outdoor e uso diário.</p>
+                        <strong class="produto-preco">R$ 149,90</strong>
+                        <form class="produto-acoes" action="#carrinho">
+                            <label for="quantidade-6">Quantidade</label>
+                            <input id="quantidade-6" name="quantidade" type="number" min="1" value="1">
+                            <button class="botao botao-principal" type="submit">Adicionar ao carrinho</button>
+                        </form>
+                    </div>
+                </article>
+
+                <!-- OPÇÃO EXTRA: copie um produto-card para adicionar mais produtos. -->
+            </section>
+
+            <section id="carrinho" class="card carrinho-resumo">
+                <div>
+                    <h2>Resumo do carrinho</h2>
+                    <p>Exemplo visual: com JavaScript, os produtos selecionados poderão aparecer aqui.</p>
+                </div>
+                <div class="carrinho-total">
+                    <span>Total de exemplo</span>
+                    <strong>R$ 0,00</strong>
+                    <button class="botao botao-principal" type="button">Finalizar compra</button>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
